@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Central decorative glowing circles representing quantum nodes -->
+    <path
+        android:pathData="M54,54m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#4D3987E5" />
+
+    <path
+        android:pathData="M54,54m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"
+        android:strokeWidth="2"
+        android:strokeColor="#809085E9" />
+
+    <!-- Bold, filled trending arrows and geometric lines representing algorithm trajectory -->
+    <path
+        android:pathData="M30,72 L46,56 L58,64 L78,36"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="30"
+                android:startY="72"
+                android:endX="78"
+                android:endY="36"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF3987E5"/>
+                <item android:offset="1" android:color="#FF0CA30C"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing arrow head pointing up-right -->
+    <path
+        android:pathData="M66,36 L78,36 L78,48"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FF0CA30C" />
+
+    <!-- Tiny mathematical quant nodes -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,72m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <path
+        android:fillColor="#FF3987E5"
+        android:pathData="M46,56m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <path
+        android:fillColor="#FF9085E9"
+        android:pathData="M58,64m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <path
+        android:fillColor="#FF0CA30C"
+        android:pathData="M78,36m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+</vector>
